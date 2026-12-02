@@ -42,7 +42,7 @@
   });
 
   /* Skill marquee + ring + waveform content */
-  var marquee = ['React.js', 'Node.js', 'Python', 'C++', 'JavaScript', 'PostgreSQL', 'MongoDB', 'RAG', 'Gemini API', 'Tailwind CSS', 'System Design'];
+  var marquee = ['React.js', 'FastAPI', 'Python', 'TypeScript', 'PostgreSQL', 'Redis', 'RAG', 'LLMs', 'XGBoost', 'Docker', 'System Design'];
   var track = document.getElementById('track');
   for (var rep = 0; rep < 2; rep++) {
     marquee.forEach(function (t, i) {
@@ -53,7 +53,7 @@
     });
   }
 
-  var ringItems = ['React.js', 'Node.js', 'Express.js', 'Python', 'C++', 'JavaScript', 'PostgreSQL', 'MongoDB', 'Tailwind CSS', 'Gemini API'];
+  var ringItems = ['React.js', 'Node.js', 'Python', 'C++', 'PostgreSQL', 'Redis', 'Docker', 'TensorFlow', 'LangChain', 'RAG'];
   var ring = document.getElementById('ring');
   var small = window.innerWidth < 640;
   var ringR = small ? 150 : 210;
@@ -196,7 +196,7 @@
     .from('header .panel', { y: 30, opacity: 0, rotationX: -25, transformPerspective: 800, duration: 0.7, stagger: 0.08 }, '-=0.4');
 
   /* Role rotator */
-  var roles = ['Full Stack Developer', 'Generative AI Builder', 'Competitive Programmer', 'Open Source Contributor'];
+  var roles = ['Full Stack Developer', 'AI and Data Science Analyst', 'Generative AI Builder', 'Competitive Programmer'];
   var ri = 0, roleEl = document.getElementById('role');
   function nextRole() {
     gsap.to(roleEl, { yPercent: -100, opacity: 0, duration: 0.35, ease: 'power2.in', onComplete: function () {
